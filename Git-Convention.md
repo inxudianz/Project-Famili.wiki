@@ -113,5 +113,7 @@ It will be assumed that if you don't have any initial on the beginning of the ti
 
 ## Merge Requirement
 For every pull request, you need to make sure that the code have been reviewed by the people assigned to it. 
+
 And also you have to make sure that the build and test run correctly ( you can check whether it run successfully or not by looking at Github Action). 
+
 And last but not least, make sure that the pull request is using the newest commits from develop ( if it's not, you can pull from develop to your branch and fix any conflict accordingly).
