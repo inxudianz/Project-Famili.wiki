@@ -63,21 +63,21 @@ every commits should start with one of these prefixes:
 
 after every prefix, we'll be following it up with the changes that we've made.
 for example:
-`add HomeViewModel ...`
+` add HomeViewModel ... `
 
-'update Coordinator ...'
+' update Coordinator ... '
 
-'doc CircularView ...'
+' doc CircularView ... '
 
-'add gestureDetection ...'
+' add gestureDetection ... '
 
 Then, you will have the option to extend the heading by providing it with detail attribute such as.
 
-'add gestureDetection *to* **<files>**'
+' add gestureDetection *to* **< files >** '
 
-'update complexity *in* **<function name>>**'
+' update complexity *in* **< function name >** '
 
-'feat Shipping *with* **<<some extension>>**'
+' feat Shipping *with* **< some extension >** '
 
 There are no fix format that will be used for the detail attributes, so feel free to spice it up with your own meaningful and short message.
 
