@@ -10,7 +10,7 @@ Try to have brief summary of what your commits or pull request have differ from 
 - **Do your task on designated branch**
 Provide enhancement to the repo by giving it improvement. With every improvement you have to do it on its designated branch.
 
-- **Try not to do destructive operation **
+- **Try not to do destructive operation**
 If it is not required to, try to avoid doing destructive operation such as force command and also deleting commits.
 
 - **Comments**
@@ -64,14 +64,19 @@ every commits should start with one of these prefixes:
 after every prefix, we'll be following it up with the changes that we've made.
 for example:
 `add HomeViewModel ...`
+
 'update Coordinator ...'
+
 'doc CircularView ...'
+
 'add gestureDetection ...'
 
 Then, you will have the option to extend the heading by providing it with detail attribute such as.
 
 'add gestureDetection *to* **<files>**'
+
 'update complexity *in* **<function name>>**'
+
 'feat Shipping *with* **<<some extension>>**'
 
 There are no fix format that will be used for the detail attributes, so feel free to spice it up with your own meaningful and short message.
@@ -107,4 +112,6 @@ ex:
 It will be assumed that if you don't have any initial on the beginning of the title that your work has been done.
 
 ## Merge Requirement
-For every pull request, you need to make sure that the code have been reviewed by the people assigned to it. And also you have to make sure that the build and test run correctly ( you can check whether it run successfully or not by looking at Github Action). And last but not least, make sure that the pull request is using the newest commits from develop ( if it's not, you can pull from develop to your branch and fix any conflict accordingly).
+For every pull request, you need to make sure that the code have been reviewed by the people assigned to it. 
+And also you have to make sure that the build and test run correctly ( you can check whether it run successfully or not by looking at Github Action). 
+And last but not least, make sure that the pull request is using the newest commits from develop ( if it's not, you can pull from develop to your branch and fix any conflict accordingly).
