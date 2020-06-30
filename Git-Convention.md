@@ -76,6 +76,10 @@ Then, you will have the option to extend the heading by providing it with detail
 
 There are no fix format that will be used for the detail attributes, so feel free to spice it up with your own meaningful and short message.
 
+- Description (Optional)
+If you want to add a optional description, make sure to give a line break after the heading so that it can be differentiate between one another.
+In the description you can add more detailed information about what you have done and also provide link corresponding to the commits ( the reason behind the changes) and also, you can 
+
 ## Issue
 If you want to create new issue, please follow the template that have been set in the repo and make sure to assign it to proper label and also project board so that it can be tracked properly. The title should be as follow:
 [<Branch Code> - <Branch Number>] <Title>
@@ -88,6 +92,19 @@ Pull request will be done from corresponding task branches to the develop branch
 [<Branch Code> - <Branch Number>] <Title>
 ex:
 [PFCMP-0001] Circular View
+
+For every pull request, you can add these initial in the begining of the title to indicate your progress on the task
+- [W]orking
+it will inform the reviewers that the PR is being worked on.
+- [B]locked
+it will inform the reviewers that the PR is being blocked by something( you can comment on the PR for further detail).
+- [T]ests
+it will inform the reviewers that the PR is in testing state for Unit Testing (UT).
+
+ex:
+[W][PFCMP-0001] Circular View
+
+It will be assumed that if you don't have any initial on the beginning of the title that your work has been done.
 
 ## Merge Requirement
 For every pull request, you need to make sure that the code have been reviewed by the people assigned to it. And also you have to make sure that the build and test run correctly ( you can check whether it run successfully or not by looking at Github Action). And last but not least, make sure that the pull request is using the newest commits from develop ( if it's not, you can pull from develop to your branch and fix any conflict accordingly).
