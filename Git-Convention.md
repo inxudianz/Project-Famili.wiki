@@ -87,16 +87,17 @@ In the description you can add more detailed information about what you have don
 
 ## Issue
 If you want to create new issue, please follow the template that have been set in the repo and make sure to assign it to proper label and also project board so that it can be tracked properly. The title should be as follow:
+
 [<Branch Code> - <Branch Number>] <Title>
-ex:
-[PFCMP-0001] Circular View
+
+ex: **[PFCMP-0001] Circular View**
 
 ## Pull Request
 Pull request will be done from corresponding task branches to the develop branch. Please use the existing format that is provided for the description. The title should be as follow:
 
 [<Branch Code> - <Branch Number>] <Title>
-ex:
-[PFCMP-0001] Circular View
+
+ex: **[PFCMP-0001] Circular View**
 
 For every pull request, please put it in draft state when the work that you are doing are not finished yet. After you open the pull request reviewer will be automatically assigned based on codeowner.
 
