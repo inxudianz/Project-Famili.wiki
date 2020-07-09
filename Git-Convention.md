@@ -98,18 +98,7 @@ Pull request will be done from corresponding task branches to the develop branch
 ex:
 [PFCMP-0001] Circular View
 
-For every pull request, you can add these initial in the begining of the title to indicate your progress on the task
-- [W]orking
-it will inform the reviewers that the PR is being worked on.
-- [B]locked
-it will inform the reviewers that the PR is being blocked by something( you can comment on the PR for further detail).
-- [T]ests
-it will inform the reviewers that the PR is in testing state for Unit Testing (UT).
-
-ex:
-[W][PFCMP-0001] Circular View
-
-It will be assumed that if you don't have any initial on the beginning of the title that your work has been done.
+For every pull request, please put it in draft state when the work that you are doing are not finished yet. After you open the pull request reviewer will be automatically assigned based on codeowner.
 
 ## Merge Requirement
 For every pull request, you need to make sure that the code have been reviewed by the people assigned to it. 
