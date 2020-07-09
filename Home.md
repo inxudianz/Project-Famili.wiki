@@ -2,10 +2,9 @@
 
 - [Introduction](#Introduction)
 - [About Us](#About-Us)
-
-- [Convention]()
-  - [Code Convention](https://github.com/inxudianz/Project-Famili/wiki/Code-Convention)
-  - [Git Convention](https://github.com/inxudianz/Project-Famili/wiki/Git-Convention)
+- [Convention](#Convention)
+  - [Code Convention](#Code-Convention)
+  - [Git Convention](#Git-Convention)
 
 ## Introduction
 Hello, we are Team Famili!
@@ -22,4 +21,11 @@ ID | Name | Role |
 [@agnespricilia17](https://github.com/agnespricilia17) | Agnes | Designer |
 NaN | Irene | Designer |
 [@caesaralberto](https://github.com/caesaralberto) | Caesar | AYCE Provider |
+
+## Convention
+
+### Code Convention
+[Code Convention Wiki](https://github.com/inxudianz/Project-Famili/wiki/Code-Convention)
+### Git Convention
+[Git Convention Wiki](https://github.com/inxudianz/Project-Famili/wiki/Git-Convention)
 
