@@ -1,7 +1,7 @@
 # Table of Content
 
 - [Introduction](#Introduction)
-- [About Us](#About Us)
+- [About Us](#About-Us)
 
 - [Convention]()
   - [Code Convention](https://github.com/inxudianz/Project-Famili/wiki/Code-Convention)
